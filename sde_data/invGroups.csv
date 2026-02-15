@@ -1,0 +1,34 @@
+groupID,categoryID,groupName,iconID,useBasePrice,anchored,anchorable,fittableNonSingleton,published
+25,6,Frigate,60,1,0,0,0,1
+26,6,Cruiser,61,1,0,0,0,1
+27,6,Battleship,62,1,0,0,0,1
+28,6,Industrial,63,1,0,0,0,1
+31,6,Destroyer,64,1,0,0,0,1
+324,6,Assault Frigate,1309,1,0,0,0,1
+358,6,Heavy Assault Cruiser,1312,1,0,0,0,1
+380,6,Deep Space Transport,1314,1,0,0,0,1
+381,6,Elite Battleship,1315,1,0,0,0,1
+419,6,Combat Battlecruiser,1316,1,0,0,0,1
+420,6,Destroyer,1380,1,0,0,0,1
+463,6,Mining Barge,1384,1,0,0,0,1
+540,6,Command Ship,1527,1,0,0,0,1
+541,6,Freighter,1538,1,0,0,0,1
+543,6,Exhumer,1544,1,0,0,0,1
+830,6,Covert Ops,1549,1,0,0,0,1
+831,6,Interceptor,1549,1,0,0,0,1
+832,6,Logistics,1549,1,0,0,0,1
+833,6,Force Recon Ship,1549,1,0,0,0,1
+834,6,Stealth Bomber,1549,1,0,0,0,1
+893,6,Electronic Attack Ship,1924,1,0,0,0,1
+894,6,Heavy Interdiction Cruiser,1924,1,0,0,0,1
+898,6,Black Ops,1924,1,0,0,0,1
+900,6,Marauder,1924,1,0,0,0,1
+941,6,Industrial Command Ship,1972,1,0,0,0,1
+963,6,Strategic Cruiser,2009,1,0,0,0,1
+1022,6,Prototype Exploration Ship,2287,1,0,0,0,1
+1201,6,Attack Battlecruiser,2710,1,0,0,0,1
+1283,6,Blockade Runner,3735,1,0,0,0,1
+1305,6,Tactical Destroyer,3763,1,0,0,0,1
+1527,6,Logistics Frigate,21659,1,0,0,0,1
+1534,6,Command Destroyer,22442,1,0,0,0,1
+1972,6,Flag Cruiser,77263,1,0,0,0,1
